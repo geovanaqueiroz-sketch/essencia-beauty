@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essência Beauty</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Essência Beauty</h1>
+<p>Beleza, cuidado e autoestima</p>
+
+</header>
+
+<nav>
+
+<a href="#">Início</a>
+<a href="#">Produtos</a>
+<a href="#">Sobre</a>
+<a href="#">Contato</a>
+
+</nav>
+
+<section class="container">
+
+<div class="card">
+
+<h2>Perfumes</h2>
+<p>Fragrâncias delicadas para todos os momentos.</p>
+<button class="comprarBtn">Comprar</button>
+
+</div>
+
+<div class="card">
+
+<h2>Cuidados com a pele</h2>
+<p>Produtos para manter sua pele saudável e hidratada.</p>
+<button class="comprarBtn">Comprar</button>
+
+</div>
+
+<div class="card">
+
+<h2>Maquiagem</h2>
+<p>Realce sua beleza com nossas maquiagens.</p>
+<button class="comprarBtn">Comprar</button> 
+
+</div>
+
+</section>
+
+<h2>Nossos Produtos</h2>
+
+<button id="verProdutos">Ver produtos</button>
+
+<div id="produtos" style="display:none;">
+<p>Perfume Essencia Beauty</p>
+<p>Creme Hidratante</p>
+<p>Kit de Maquiagem</p>
+</div>
+
+<h2>Cadastre-se</h2>
+
+<div class="cadastro">
+  <input type="text" id="nome" placeholder="Seu nome">
+  <input type="email" id="email" placeholder="Seu email">
+  <button id="cadastrarBtn">Cadastrar</button>
+</div>
+
+<p id="mensagemCadastro"></p>
+
+<h2>Forma de Pagamento</h2>
+
+<div class="pagamento">
+  
+  <label>
+    <input type="radio" name="pagamento" value="pix"> Pix
+  </label>
+
+  <label>
+    <input type="radio" name="pagamento" value="cartao"> Cartão de Crédito
+  </label>
+
+  <button id="pagarBtn">Finalizar Compra</button>
+
+</div>
+
+<p id="mensagemPagamento"></p>
+
+
+<footer>
+
+<p>© 2026 Essência Beauty</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
